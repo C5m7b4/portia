@@ -1,0 +1,40 @@
+pool:
+  max_hot: 2
+  max_hot_embed: 1
+  idle_evict_seconds: 900
+  port_range_start: 18000
+  llama_server_bin: C:/tools/llama.cpp/llama-server.exe
+  startup_timeout_seconds: 120
+models:
+- name: qwen2.5-0.5b-instruct-q5_k_m
+  gguf_path: models\qwen2.5-0.5b-instruct-q5_k_m.gguf
+  kind: chat
+  context_size: 8192
+  gpu_layers: 99
+  supports_tools: true
+  tool_format: qwen
+  defaults:
+    temperature: 0.2
+    top_p: 0.9
+  server_args: []
+- name: hermes-3-llama-3.1-8b-q6_k
+  gguf_path: models\Hermes-3-Llama-3.1-8B-Q6_K.gguf
+  kind: chat
+  context_size: 8192
+  gpu_layers: 99
+  supports_tools: true
+  tool_format: hermes
+  defaults:
+    temperature: 0.2
+    top_p: 0.9
+  server_args: []
+- name: nomic-embed-text-v1.5.f16
+  gguf_path: models\nomic-embed-text-v1.5.f16.gguf
+  kind: embed
+  context_size: 8192
+  gpu_layers: 99
+  supports_tools: false
+  pooling: mean
+  defaults: {}
+  server_args: []
+mcp_servers: []

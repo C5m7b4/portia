@@ -1,0 +1,13 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+models/Hermes-3-Llama-3.1-8B-Q6_K.gguf
+models/qwen2.5-0.5b-instruct-q5_k_m.gguf
+models/nomic-embed-text-v1.5.f16.gguf

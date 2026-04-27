@@ -1,0 +1,11 @@
+
+=== spawn 2026-04-23 00:54:03 pid=83160 port=18000 ===
+argv: llama-server --model models\qwen2.5-0.5b-instruct-q5_k_m.gguf --ctx-size 8192 --n-gpu-layers 99 --host 127.0.0.1 --port 18000 --log-disable --chat-template qwen2
+
+=== spawn 2026-04-23 01:04:00 pid=61316 port=18000 ===
+argv: C:/tools/llama.cpp/llama-server.exe --model models\qwen2.5-0.5b-instruct-q5_k_m.gguf --ctx-size 8192 --n-gpu-layers 99 --host 127.0.0.1 --port 18000 --log-disable --chat-template qwen2
+ggml_cuda_init: found 1 CUDA devices (Total VRAM: 24563 MiB):
+  Device 0: NVIDIA GeForce RTX 4090, compute capability 8.9, VMM: yes, VRAM: 24563 MiB
+load_backend: loaded CUDA backend from C:\tools\llama.cpp\ggml-cuda.dll
+load_backend: loaded RPC backend from C:\tools\llama.cpp\ggml-rpc.dll
+load_backend: loaded CPU backend from C:\tools\llama.cpp\ggml-cpu-alderlake.dll

@@ -1,0 +1,4 @@
+
+=== spawn 2026-04-23 00:18:22 pid=81796 port=18000 ===
+argv: echo --model C:\Users\c5m7b\AppData\Local\Temp\pytest-of-c5m7b\pytest-156\test_chat_completion_plain0\m.gguf --ctx-size 8192 --n-gpu-layers 0 --host 127.0.0.1 --port 18000 --log-disable
+--model C:\Users\c5m7b\AppData\Local\Temp\pytest-of-c5m7b\pytest-156\test_chat_completion_plain0\m.gguf --ctx-size 8192 --n-gpu-layers 0 --host 127.0.0.1 --port 18000 --log-disable
