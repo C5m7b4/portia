@@ -20,10 +20,13 @@ models:
 - name: hermes-3-llama-3.1-8b-q6_k
   gguf_path: models\Hermes-3-Llama-3.1-8B-Q6_K.gguf
   kind: chat
-  context_size: 8192
+  context_size: 32768
   gpu_layers: 99
   supports_tools: true
   tool_format: hermes
+  flash_attn: true
+  cache_type_k: q8_0
+  cache_type_v: q8_0
   defaults:
     temperature: 0.2
     top_p: 0.9

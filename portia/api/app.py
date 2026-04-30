@@ -63,6 +63,10 @@ def create_app(settings: Settings | None = None) -> FastAPI:
     app.include_router(openai_router)
     app.include_router(admin_router)
 
+    @app.get("/health")
+    async def health():
+        return {"status": "ok"}
+
     @app.exception_handler(Exception)
     async def _unhandled(request: Request, exc: Exception):
         tb = traceback.format_exc()

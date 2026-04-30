@@ -214,3 +214,206 @@ ggml_cuda_init: found 1 CUDA devices (Total VRAM: 24563 MiB):
 load_backend: loaded CUDA backend from C:\tools\llama.cpp\ggml-cuda.dll
 load_backend: loaded RPC backend from C:\tools\llama.cpp\ggml-rpc.dll
 load_backend: loaded CPU backend from C:\tools\llama.cpp\ggml-cpu-alderlake.dll
+
+=== spawn 2026-04-27 13:46:56 pid=84220 port=18000 ===
+argv: C:/tools/llama.cpp/llama-server.exe --model models\Hermes-3-Llama-3.1-8B-Q6_K.gguf --ctx-size 8192 --n-gpu-layers 99 --host 127.0.0.1 --port 18000 --log-disable
+ggml_cuda_init: found 1 CUDA devices (Total VRAM: 24563 MiB):
+  Device 0: NVIDIA GeForce RTX 4090, compute capability 8.9, VMM: yes, VRAM: 24563 MiB
+load_backend: loaded CUDA backend from C:\tools\llama.cpp\ggml-cuda.dll
+load_backend: loaded RPC backend from C:\tools\llama.cpp\ggml-rpc.dll
+load_backend: loaded CPU backend from C:\tools\llama.cpp\ggml-cpu-alderlake.dll
+
+=== spawn 2026-04-27 14:01:36 pid=16748 port=18000 ===
+argv: C:/tools/llama.cpp/llama-server.exe --model models\Hermes-3-Llama-3.1-8B-Q6_K.gguf --ctx-size 32768 --n-gpu-layers 99 --host 127.0.0.1 --port 18000 --log-disable -fa --cache-type-k q8_0 --cache-type-v q8_0
+ggml_cuda_init: found 1 CUDA devices (Total VRAM: 24563 MiB):
+  Device 0: NVIDIA GeForce RTX 4090, compute capability 8.9, VMM: yes, VRAM: 24563 MiB
+load_backend: loaded CUDA backend from C:\tools\llama.cpp\ggml-cuda.dll
+load_backend: loaded RPC backend from C:\tools\llama.cpp\ggml-rpc.dll
+load_backend: loaded CPU backend from C:\tools\llama.cpp\ggml-cpu-alderlake.dll
+error while handling argument "-fa": error: unknown value for --flash-attn: '--cache-type-k'
+
+
+usage:
+-fa,   --flash-attn [on|off|auto]       set Flash Attention use ('on', 'off', or 'auto', default: 'auto')
+                                        (env: LLAMA_ARG_FLASH_ATTN)
+
+
+to show complete usage, run with -h
+
+=== spawn 2026-04-27 14:01:37 pid=16748 port=18000 ===
+argv: C:/tools/llama.cpp/llama-server.exe --model models\Hermes-3-Llama-3.1-8B-Q6_K.gguf --ctx-size 32768 --n-gpu-layers 99 --host 127.0.0.1 --port 18000 --log-disable -fa --cache-type-k q8_0 --cache-type-v q8_0
+ggml_cuda_init: found 1 CUDA devices (Total VRAM: 24563 MiB):
+  Device 0: NVIDIA GeForce RTX 4090, compute capability 8.9, VMM: yes, VRAM: 24563 MiB
+load_backend: loaded CUDA backend from C:\tools\llama.cpp\ggml-cuda.dll
+load_backend: loaded RPC backend from C:\tools\llama.cpp\ggml-rpc.dll
+load_backend: loaded CPU backend from C:\tools\llama.cpp\ggml-cpu-alderlake.dll
+error while handling argument "-fa": error: unknown value for --flash-attn: '--cache-type-k'
+
+
+usage:
+-fa,   --flash-attn [on|off|auto]       set Flash Attention use ('on', 'off', or 'auto', default: 'auto')
+                                        (env: LLAMA_ARG_FLASH_ATTN)
+
+
+to show complete usage, run with -h
+
+=== spawn 2026-04-27 14:01:39 pid=16748 port=18000 ===
+argv: C:/tools/llama.cpp/llama-server.exe --model models\Hermes-3-Llama-3.1-8B-Q6_K.gguf --ctx-size 32768 --n-gpu-layers 99 --host 127.0.0.1 --port 18000 --log-disable -fa --cache-type-k q8_0 --cache-type-v q8_0
+ggml_cuda_init: found 1 CUDA devices (Total VRAM: 24563 MiB):
+  Device 0: NVIDIA GeForce RTX 4090, compute capability 8.9, VMM: yes, VRAM: 24563 MiB
+load_backend: loaded CUDA backend from C:\tools\llama.cpp\ggml-cuda.dll
+load_backend: loaded RPC backend from C:\tools\llama.cpp\ggml-rpc.dll
+load_backend: loaded CPU backend from C:\tools\llama.cpp\ggml-cpu-alderlake.dll
+error while handling argument "-fa": error: unknown value for --flash-attn: '--cache-type-k'
+
+
+usage:
+-fa,   --flash-attn [on|off|auto]       set Flash Attention use ('on', 'off', or 'auto', default: 'auto')
+                                        (env: LLAMA_ARG_FLASH_ATTN)
+
+
+to show complete usage, run with -h
+
+=== spawn 2026-04-27 14:03:34 pid=94488 port=18000 ===
+argv: C:/tools/llama.cpp/llama-server.exe --model models\Hermes-3-Llama-3.1-8B-Q6_K.gguf --ctx-size 32768 --n-gpu-layers 99 --host 127.0.0.1 --port 18000 --log-disable -fa on --cache-type-k q8_0 --cache-type-v q8_0
+ggml_cuda_init: found 1 CUDA devices (Total VRAM: 24563 MiB):
+  Device 0: NVIDIA GeForce RTX 4090, compute capability 8.9, VMM: yes, VRAM: 24563 MiB
+load_backend: loaded CUDA backend from C:\tools\llama.cpp\ggml-cuda.dll
+load_backend: loaded RPC backend from C:\tools\llama.cpp\ggml-rpc.dll
+load_backend: loaded CPU backend from C:\tools\llama.cpp\ggml-cpu-alderlake.dll
+
+=== spawn 2026-04-28 09:30:05 pid=41932 port=18000 ===
+argv: C:/tools/llama.cpp/llama-server.exe --model models\Hermes-3-Llama-3.1-8B-Q6_K.gguf --ctx-size 32768 --n-gpu-layers 99 --host 127.0.0.1 --port 18000 --log-disable -fa on --cache-type-k q8_0 --cache-type-v q8_0
+ggml_cuda_init: found 1 CUDA devices (Total VRAM: 24563 MiB):
+  Device 0: NVIDIA GeForce RTX 4090, compute capability 8.9, VMM: yes, VRAM: 24563 MiB
+load_backend: loaded CUDA backend from C:\tools\llama.cpp\ggml-cuda.dll
+load_backend: loaded RPC backend from C:\tools\llama.cpp\ggml-rpc.dll
+load_backend: loaded CPU backend from C:\tools\llama.cpp\ggml-cpu-alderlake.dll
+
+=== spawn 2026-04-28 09:33:41 pid=3116 port=18000 ===
+argv: C:/tools/llama.cpp/llama-server.exe --model models\Hermes-3-Llama-3.1-8B-Q6_K.gguf --ctx-size 32768 --n-gpu-layers 99 --host 127.0.0.1 --port 18000 --log-disable -fa on --cache-type-k q8_0 --cache-type-v q8_0
+ggml_cuda_init: found 1 CUDA devices (Total VRAM: 24563 MiB):
+  Device 0: NVIDIA GeForce RTX 4090, compute capability 8.9, VMM: yes, VRAM: 24563 MiB
+load_backend: loaded CUDA backend from C:\tools\llama.cpp\ggml-cuda.dll
+load_backend: loaded RPC backend from C:\tools\llama.cpp\ggml-rpc.dll
+load_backend: loaded CPU backend from C:\tools\llama.cpp\ggml-cpu-alderlake.dll
+
+=== spawn 2026-04-28 09:52:54 pid=3116 port=18000 ===
+argv: C:/tools/llama.cpp/llama-server.exe --model models\Hermes-3-Llama-3.1-8B-Q6_K.gguf --ctx-size 32768 --n-gpu-layers 99 --host 127.0.0.1 --port 18000 --log-disable -fa on --cache-type-k q8_0 --cache-type-v q8_0
+ggml_cuda_init: found 1 CUDA devices (Total VRAM: 24563 MiB):
+  Device 0: NVIDIA GeForce RTX 4090, compute capability 8.9, VMM: yes, VRAM: 24563 MiB
+load_backend: loaded CUDA backend from C:\tools\llama.cpp\ggml-cuda.dll
+load_backend: loaded RPC backend from C:\tools\llama.cpp\ggml-rpc.dll
+load_backend: loaded CPU backend from C:\tools\llama.cpp\ggml-cpu-alderlake.dll
+
+=== spawn 2026-04-28 11:22:41 pid=3116 port=18000 ===
+argv: C:/tools/llama.cpp/llama-server.exe --model models\Hermes-3-Llama-3.1-8B-Q6_K.gguf --ctx-size 32768 --n-gpu-layers 99 --host 127.0.0.1 --port 18000 --log-disable -fa on --cache-type-k q8_0 --cache-type-v q8_0
+ggml_cuda_init: found 1 CUDA devices (Total VRAM: 24563 MiB):
+  Device 0: NVIDIA GeForce RTX 4090, compute capability 8.9, VMM: yes, VRAM: 24563 MiB
+load_backend: loaded CUDA backend from C:\tools\llama.cpp\ggml-cuda.dll
+load_backend: loaded RPC backend from C:\tools\llama.cpp\ggml-rpc.dll
+load_backend: loaded CPU backend from C:\tools\llama.cpp\ggml-cpu-alderlake.dll
+
+=== spawn 2026-04-28 11:47:41 pid=3116 port=18000 ===
+argv: C:/tools/llama.cpp/llama-server.exe --model models\Hermes-3-Llama-3.1-8B-Q6_K.gguf --ctx-size 32768 --n-gpu-layers 99 --host 127.0.0.1 --port 18000 --log-disable -fa on --cache-type-k q8_0 --cache-type-v q8_0
+ggml_cuda_init: found 1 CUDA devices (Total VRAM: 24563 MiB):
+  Device 0: NVIDIA GeForce RTX 4090, compute capability 8.9, VMM: yes, VRAM: 24563 MiB
+load_backend: loaded CUDA backend from C:\tools\llama.cpp\ggml-cuda.dll
+load_backend: loaded RPC backend from C:\tools\llama.cpp\ggml-rpc.dll
+load_backend: loaded CPU backend from C:\tools\llama.cpp\ggml-cpu-alderlake.dll
+
+=== spawn 2026-04-28 12:51:15 pid=3116 port=18000 ===
+argv: C:/tools/llama.cpp/llama-server.exe --model models\Hermes-3-Llama-3.1-8B-Q6_K.gguf --ctx-size 32768 --n-gpu-layers 99 --host 127.0.0.1 --port 18000 --log-disable -fa on --cache-type-k q8_0 --cache-type-v q8_0
+ggml_cuda_init: found 1 CUDA devices (Total VRAM: 24563 MiB):
+  Device 0: NVIDIA GeForce RTX 4090, compute capability 8.9, VMM: yes, VRAM: 24563 MiB
+load_backend: loaded CUDA backend from C:\tools\llama.cpp\ggml-cuda.dll
+load_backend: loaded RPC backend from C:\tools\llama.cpp\ggml-rpc.dll
+load_backend: loaded CPU backend from C:\tools\llama.cpp\ggml-cpu-alderlake.dll
+
+=== spawn 2026-04-28 14:09:16 pid=3116 port=18000 ===
+argv: C:/tools/llama.cpp/llama-server.exe --model models\Hermes-3-Llama-3.1-8B-Q6_K.gguf --ctx-size 32768 --n-gpu-layers 99 --host 127.0.0.1 --port 18000 --log-disable -fa on --cache-type-k q8_0 --cache-type-v q8_0
+ggml_cuda_init: found 1 CUDA devices (Total VRAM: 24563 MiB):
+  Device 0: NVIDIA GeForce RTX 4090, compute capability 8.9, VMM: yes, VRAM: 24563 MiB
+load_backend: loaded CUDA backend from C:\tools\llama.cpp\ggml-cuda.dll
+load_backend: loaded RPC backend from C:\tools\llama.cpp\ggml-rpc.dll
+load_backend: loaded CPU backend from C:\tools\llama.cpp\ggml-cpu-alderlake.dll
+
+=== spawn 2026-04-28 16:14:51 pid=33160 port=18000 ===
+argv: C:/tools/llama.cpp/llama-server.exe --model models\Hermes-3-Llama-3.1-8B-Q6_K.gguf --ctx-size 32768 --n-gpu-layers 99 --host 127.0.0.1 --port 18000 --log-disable -fa on --cache-type-k q8_0 --cache-type-v q8_0
+ggml_cuda_init: found 1 CUDA devices (Total VRAM: 24563 MiB):
+  Device 0: NVIDIA GeForce RTX 4090, compute capability 8.9, VMM: yes, VRAM: 24563 MiB
+load_backend: loaded CUDA backend from C:\tools\llama.cpp\ggml-cuda.dll
+load_backend: loaded RPC backend from C:\tools\llama.cpp\ggml-rpc.dll
+load_backend: loaded CPU backend from C:\tools\llama.cpp\ggml-cpu-alderlake.dll
+
+=== spawn 2026-04-30 08:37:24 pid=46724 port=18000 ===
+argv: C:/tools/llama.cpp/llama-server.exe --model models\Hermes-3-Llama-3.1-8B-Q6_K.gguf --ctx-size 32768 --n-gpu-layers 99 --host 127.0.0.1 --port 18000 --log-disable -fa on --cache-type-k q8_0 --cache-type-v q8_0
+ggml_cuda_init: found 1 CUDA devices (Total VRAM: 24563 MiB):
+  Device 0: NVIDIA GeForce RTX 4090, compute capability 8.9, VMM: yes, VRAM: 24563 MiB
+load_backend: loaded CUDA backend from C:\tools\llama.cpp\ggml-cuda.dll
+load_backend: loaded RPC backend from C:\tools\llama.cpp\ggml-rpc.dll
+load_backend: loaded CPU backend from C:\tools\llama.cpp\ggml-cpu-alderlake.dll
+
+=== spawn 2026-04-30 09:06:34 pid=46724 port=18000 ===
+argv: C:/tools/llama.cpp/llama-server.exe --model models\Hermes-3-Llama-3.1-8B-Q6_K.gguf --ctx-size 32768 --n-gpu-layers 99 --host 127.0.0.1 --port 18000 --log-disable -fa on --cache-type-k q8_0 --cache-type-v q8_0
+ggml_cuda_init: found 1 CUDA devices (Total VRAM: 24563 MiB):
+  Device 0: NVIDIA GeForce RTX 4090, compute capability 8.9, VMM: yes, VRAM: 24563 MiB
+load_backend: loaded CUDA backend from C:\tools\llama.cpp\ggml-cuda.dll
+load_backend: loaded RPC backend from C:\tools\llama.cpp\ggml-rpc.dll
+load_backend: loaded CPU backend from C:\tools\llama.cpp\ggml-cpu-alderlake.dll
+
+=== spawn 2026-04-30 09:34:47 pid=46724 port=18000 ===
+argv: C:/tools/llama.cpp/llama-server.exe --model models\Hermes-3-Llama-3.1-8B-Q6_K.gguf --ctx-size 32768 --n-gpu-layers 99 --host 127.0.0.1 --port 18000 --log-disable -fa on --cache-type-k q8_0 --cache-type-v q8_0
+ggml_cuda_init: found 1 CUDA devices (Total VRAM: 24563 MiB):
+  Device 0: NVIDIA GeForce RTX 4090, compute capability 8.9, VMM: yes, VRAM: 24563 MiB
+load_backend: loaded CUDA backend from C:\tools\llama.cpp\ggml-cuda.dll
+load_backend: loaded RPC backend from C:\tools\llama.cpp\ggml-rpc.dll
+load_backend: loaded CPU backend from C:\tools\llama.cpp\ggml-cpu-alderlake.dll
+
+=== spawn 2026-04-30 11:03:22 pid=46724 port=18000 ===
+argv: C:/tools/llama.cpp/llama-server.exe --model models\Hermes-3-Llama-3.1-8B-Q6_K.gguf --ctx-size 32768 --n-gpu-layers 99 --host 127.0.0.1 --port 18000 --log-disable -fa on --cache-type-k q8_0 --cache-type-v q8_0
+ggml_cuda_init: found 1 CUDA devices (Total VRAM: 24563 MiB):
+  Device 0: NVIDIA GeForce RTX 4090, compute capability 8.9, VMM: yes, VRAM: 24563 MiB
+load_backend: loaded CUDA backend from C:\tools\llama.cpp\ggml-cuda.dll
+load_backend: loaded RPC backend from C:\tools\llama.cpp\ggml-rpc.dll
+load_backend: loaded CPU backend from C:\tools\llama.cpp\ggml-cpu-alderlake.dll
+
+=== spawn 2026-04-30 12:07:45 pid=46724 port=18000 ===
+argv: C:/tools/llama.cpp/llama-server.exe --model models\Hermes-3-Llama-3.1-8B-Q6_K.gguf --ctx-size 32768 --n-gpu-layers 99 --host 127.0.0.1 --port 18000 --log-disable -fa on --cache-type-k q8_0 --cache-type-v q8_0
+ggml_cuda_init: found 1 CUDA devices (Total VRAM: 24563 MiB):
+  Device 0: NVIDIA GeForce RTX 4090, compute capability 8.9, VMM: yes, VRAM: 24563 MiB
+load_backend: loaded CUDA backend from C:\tools\llama.cpp\ggml-cuda.dll
+load_backend: loaded RPC backend from C:\tools\llama.cpp\ggml-rpc.dll
+load_backend: loaded CPU backend from C:\tools\llama.cpp\ggml-cpu-alderlake.dll
+
+=== spawn 2026-04-30 12:31:46 pid=46724 port=18000 ===
+argv: C:/tools/llama.cpp/llama-server.exe --model models\Hermes-3-Llama-3.1-8B-Q6_K.gguf --ctx-size 32768 --n-gpu-layers 99 --host 127.0.0.1 --port 18000 --log-disable -fa on --cache-type-k q8_0 --cache-type-v q8_0
+ggml_cuda_init: found 1 CUDA devices (Total VRAM: 24563 MiB):
+  Device 0: NVIDIA GeForce RTX 4090, compute capability 8.9, VMM: yes, VRAM: 24563 MiB
+load_backend: loaded CUDA backend from C:\tools\llama.cpp\ggml-cuda.dll
+load_backend: loaded RPC backend from C:\tools\llama.cpp\ggml-rpc.dll
+load_backend: loaded CPU backend from C:\tools\llama.cpp\ggml-cpu-alderlake.dll
+
+=== spawn 2026-04-30 12:51:31 pid=46724 port=18000 ===
+argv: C:/tools/llama.cpp/llama-server.exe --model models\Hermes-3-Llama-3.1-8B-Q6_K.gguf --ctx-size 32768 --n-gpu-layers 99 --host 127.0.0.1 --port 18000 --log-disable -fa on --cache-type-k q8_0 --cache-type-v q8_0
+ggml_cuda_init: found 1 CUDA devices (Total VRAM: 24563 MiB):
+  Device 0: NVIDIA GeForce RTX 4090, compute capability 8.9, VMM: yes, VRAM: 24563 MiB
+load_backend: loaded CUDA backend from C:\tools\llama.cpp\ggml-cuda.dll
+load_backend: loaded RPC backend from C:\tools\llama.cpp\ggml-rpc.dll
+load_backend: loaded CPU backend from C:\tools\llama.cpp\ggml-cpu-alderlake.dll
+
+=== spawn 2026-04-30 14:14:53 pid=46724 port=18000 ===
+argv: C:/tools/llama.cpp/llama-server.exe --model models\Hermes-3-Llama-3.1-8B-Q6_K.gguf --ctx-size 32768 --n-gpu-layers 99 --host 127.0.0.1 --port 18000 --log-disable -fa on --cache-type-k q8_0 --cache-type-v q8_0
+ggml_cuda_init: found 1 CUDA devices (Total VRAM: 24563 MiB):
+  Device 0: NVIDIA GeForce RTX 4090, compute capability 8.9, VMM: yes, VRAM: 24563 MiB
+load_backend: loaded CUDA backend from C:\tools\llama.cpp\ggml-cuda.dll
+load_backend: loaded RPC backend from C:\tools\llama.cpp\ggml-rpc.dll
+load_backend: loaded CPU backend from C:\tools\llama.cpp\ggml-cpu-alderlake.dll
+
+=== spawn 2026-04-30 14:38:07 pid=46724 port=18000 ===
+argv: C:/tools/llama.cpp/llama-server.exe --model models\Hermes-3-Llama-3.1-8B-Q6_K.gguf --ctx-size 32768 --n-gpu-layers 99 --host 127.0.0.1 --port 18000 --log-disable -fa on --cache-type-k q8_0 --cache-type-v q8_0
+ggml_cuda_init: found 1 CUDA devices (Total VRAM: 24563 MiB):
+  Device 0: NVIDIA GeForce RTX 4090, compute capability 8.9, VMM: yes, VRAM: 24563 MiB
+load_backend: loaded CUDA backend from C:\tools\llama.cpp\ggml-cuda.dll
+load_backend: loaded RPC backend from C:\tools\llama.cpp\ggml-rpc.dll
+load_backend: loaded CPU backend from C:\tools\llama.cpp\ggml-cpu-alderlake.dll

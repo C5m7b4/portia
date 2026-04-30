@@ -68,6 +68,12 @@ class LlamaServerProcess:
         if e.kind == "embed":
             argv += ["--embeddings"]
             argv += ["--pooling", e.pooling or "mean"]
+        if e.flash_attn:
+            argv += ["-fa", "on"]
+        if e.cache_type_k:
+            argv += ["--cache-type-k", e.cache_type_k]
+        if e.cache_type_v:
+            argv += ["--cache-type-v", e.cache_type_v]
         if e.chat_template:
             argv += ["--chat-template", e.chat_template]
         argv += e.server_args

@@ -33,6 +33,9 @@ class ModelEntry(BaseModel):
     tool_format: ToolFormat | None = None
     chat_template: str | None = None
     pooling: Literal["none", "mean", "cls", "last", "rank"] | None = None
+    flash_attn: bool = False
+    cache_type_k: Literal["f32", "f16", "bf16", "q8_0", "q5_1", "q5_0", "q4_1", "q4_0"] | None = None
+    cache_type_v: Literal["f32", "f16", "bf16", "q8_0", "q5_1", "q5_0", "q4_1", "q4_0"] | None = None
     defaults: SamplerDefaults = Field(default_factory=SamplerDefaults)
     server_args: list[str] = Field(default_factory=list)
 
